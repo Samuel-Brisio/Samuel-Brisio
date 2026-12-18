@@ -70,7 +70,7 @@ The project aims to integrate reading, vocabulary acquisition, and spaced repeti
 
 **Status:** In active development.
 
-### [Cloud-Native Music Recommendation System](https://github.com/Samuel-Brisio/Cloud_Assingment_2)
+### [Cloud-Native Music Recommendation System](https://github.com/Samuel-Brisio/cloud-native-music-recommender)
 
 An academic MLOps project focused on integrating music recommendation models with microservices, REST APIs, container orchestration, and automated cloud deployment.
 
@@ -78,7 +78,7 @@ The project explores the integration of machine learning workflows with DevOps p
 
 **Technologies:** Python, Machine Learning, Docker, Kubernetes, ArgoCD, REST APIs, CI/CD.
 
-### [Serverless Computing & Resource Monitoring](https://github.com/Samuel-Brisio/Cloud_Third_Assignment)
+### [Serverless Computing & Resource Monitoring](https://github.com/Samuel-Brisio/serverless-monitoring-platform)
 
 A cloud computing project focused on serverless architectures, infrastructure metrics processing, monitoring dashboards, and configurable function execution runtimes.
 
